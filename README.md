@@ -14,6 +14,8 @@ This is a list of all R packages using Rust on CRAN.
   Grid System
 - [ahocorasick](https://cran.r-project.org/package=ahocorasick) - Fast
   Multi-Pattern String Matching with the ‘Aho-Corasick’ Algorithm
+- [annsearchR](https://cran.r-project.org/package=annsearchR) - Fast
+  Approximate Nearest Neighbour Search
 - [arcgis](https://cran.r-project.org/package=arcgis) - ArcGIS Location
   Services Meta-Package
 - [arcgisgeocode](https://cran.r-project.org/package=arcgisgeocode) - A
@@ -54,9 +56,13 @@ This is a list of all R packages using Rust on CRAN.
   Reachability-Based Primitives for Graphical Causal Inference
 - [clarabel](https://cran.r-project.org/package=clarabel) - Interior
   Point Conic Optimization Solver
+- [connectivity](https://cran.r-project.org/package=connectivity) -
+  Multi-Resolution Landscape Connectivity
 
 ## D
 
+- [datasusr](https://cran.r-project.org/package=datasusr) - Fast Access
+  to Brazilian Public Health Data from ‘DATASUS’
 - [datefixR](https://cran.r-project.org/package=datefixR) - Standardize
   Dates in Different Formats or with Missing Data
 - [delta.sharing](https://cran.r-project.org/package=delta.sharing) -
@@ -68,6 +74,8 @@ This is a list of all R packages using Rust on CRAN.
 
 ## E
 
+- [eigentrail](https://cran.r-project.org/package=eigentrail) - Checked
+  Covariance Trajectories and Eigenspace Stability
 - [enderecobr](https://cran.r-project.org/package=enderecobr) -
   Padronizador de Endereços Brasileiros (Brazilian Addresses
   Standardizer)
@@ -146,12 +154,14 @@ This is a list of all R packages using Rust on CRAN.
 ## L
 
 - [libipldr](https://cran.r-project.org/package=libipldr) - R Bindings
-  to the ‘Rust’ ‘IPLD’ Library
+  to ‘Rust’ ‘IPLD’ Libraries
 - [llmjson](https://cran.r-project.org/package=llmjson) - Repair
   Malformed JSON Strings
 
 ## M
 
+- [manifoldsR](https://cran.r-project.org/package=manifoldsR) - Fast
+  Low-Dimensional Embeddings and Clustering via ‘Rust’
 - [ml](https://cran.r-project.org/package=ml) - Supervised Learning with
   Mandatory Splits and Seeds
 - [mx.crypto](https://cran.r-project.org/package=mx.crypto) - Matrix
@@ -161,8 +171,8 @@ This is a list of all R packages using Rust on CRAN.
 
 - [orbweaver](https://cran.r-project.org/package=orbweaver) - Fast and
   Efficient Graph Data Structures
-- [osmnxr](https://cran.r-project.org/package=osmnxr) - Download, Model
-  and Analyze ‘OpenStreetMap’ Street Networks
+- [osmnxr](https://cran.r-project.org/package=osmnxr) - An R Port of
+  ‘OSMnx’ for ‘OpenStreetMap’ Street Networks
 
 ## P
 
@@ -172,6 +182,11 @@ This is a list of all R packages using Rust on CRAN.
   Parsing, Analysis and Dialect Translation
 - [prqlr](https://cran.r-project.org/package=prqlr) - R Bindings for the
   ‘prqlc’ Rust Library
+
+## Q
+
+- [qspquest](https://cran.r-project.org/package=qspquest) - Pharmacology
+  Model Simulation and Bounded Estimation
 
 ## R
 
@@ -195,6 +210,8 @@ This is a list of all R packages using Rust on CRAN.
   Functions for Regime Shift Analysis
 - [rtiktoken](https://cran.r-project.org/package=rtiktoken) - A
   Byte-Pair-Encoding (BPE) Tokenizer for OpenAI’s Large Language Models
+- [rxeval](https://cran.r-project.org/package=rxeval) - Evaluate
+  ‘ODK’/‘OpenRosa’ ‘XForms’ Logic
 
 ## S
 
@@ -210,6 +227,8 @@ This is a list of all R packages using Rust on CRAN.
   Piecewise Regression with Smoothed Change-Points
 - [socratadata](https://cran.r-project.org/package=socratadata) -
   Explore Socrata Data with Ease
+- [spice](https://cran.r-project.org/package=spice) - Circuit Simulation
+  with a ‘SPICE3f5’-Derived Engine
 - [spopt](https://cran.r-project.org/package=spopt) - Spatial
   Optimization for Regionalization, Facility Location, and Market
   Analysis
@@ -221,7 +240,7 @@ This is a list of all R packages using Rust on CRAN.
 - [tantivyr](https://cran.r-project.org/package=tantivyr) - Fast
   Full-Text Search for R with ‘Tantivy’
 - [tarpolyglot](https://cran.r-project.org/package=tarpolyglot) - Run
-  Python, Julia, and Rust Inside ‘targets’ Pipeline Steps
+  ‘Python’, ‘Julia’, ‘Rust’, and ‘C++’ Inside ‘targets’ Pipeline Steps
 - [tera](https://cran.r-project.org/package=tera) - Generate Text and
   Documents with the Tera Templating Engine
 - [tergo](https://cran.r-project.org/package=tergo) - Style Your Code
@@ -229,6 +248,8 @@ This is a list of all R packages using Rust on CRAN.
 - [tinyimg](https://cran.r-project.org/package=tinyimg) - Optimize and
   Compress Images
 - [tok](https://cran.r-project.org/package=tok) - Fast Text Tokenization
+- [tokr](https://cran.r-project.org/package=tokr) - Process Models in
+  the Plain-Text Language ‘tok’
 - [tomledit](https://cran.r-project.org/package=tomledit) - Parse, Read,
   and Edit ‘TOML’
 
@@ -239,6 +260,8 @@ This is a list of all R packages using Rust on CRAN.
 
 ## W
 
+- [walkability](https://cran.r-project.org/package=walkability) - Urban
+  Walkability and Active Transit Network Analysis
 - [waysign](https://cran.r-project.org/package=waysign) - Multi-Purpose
   and High-Performance Routing
 - [WebGestaltR](https://cran.r-project.org/package=WebGestaltR) - Gene
@@ -251,6 +274,8 @@ This is a list of all R packages using Rust on CRAN.
 
 ## Y
 
+- [yamaa](https://cran.r-project.org/package=yamaa) - Clinical Data
+  Standardization Using ‘YAML’ Specifications
 - [yaml12](https://cran.r-project.org/package=yaml12) - Fast ‘YAML’ 1.2
   Parser and Formatter
 - [ymd](https://cran.r-project.org/package=ymd) - Parse ‘YMD’ Format
