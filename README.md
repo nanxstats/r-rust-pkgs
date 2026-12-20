@@ -12,6 +12,8 @@ This is a list of all R packages using Rust on CRAN.
 
 - [a5R](https://cran.r-project.org/package=a5R) - ‘A5’ Discrete Global
   Grid System
+- [addr](https://cran.r-project.org/package=addr) - Clean, Parse,
+  Harmonize, Match, and Locate Messy Real-World US Addresses
 - [ahocorasick](https://cran.r-project.org/package=ahocorasick) - Fast
   Multi-Pattern String Matching with the ‘Aho-Corasick’ Algorithm
 - [annsearchR](https://cran.r-project.org/package=annsearchR) - Fast
@@ -48,6 +50,8 @@ This is a list of all R packages using Rust on CRAN.
   Interface
 - [caviarpd](https://cran.r-project.org/package=caviarpd) - Cluster
   Analysis via Random Partition Distributions
+- [chromy](https://cran.r-project.org/package=chromy) - Chromy’s
+  Sequential Sampling with Probability Minimum Replacement
 - [churon](https://cran.r-project.org/package=churon) - ‘ONNX Runtime’
   Integration
 - [cidian](https://cran.r-project.org/package=cidian) - Read and Parse
@@ -61,6 +65,8 @@ This is a list of all R packages using Rust on CRAN.
 
 ## D
 
+- [datamonger](https://cran.r-project.org/package=datamonger) -
+  Reproducible Retrieval and Decoding of Public Research Data
 - [datasusr](https://cran.r-project.org/package=datasusr) - Fast Access
   to Brazilian Public Health Data from ‘DATASUS’
 - [datefixR](https://cran.r-project.org/package=datefixR) - Standardize
@@ -178,6 +184,8 @@ This is a list of all R packages using Rust on CRAN.
 
 - [pdfsigner](https://cran.r-project.org/package=pdfsigner) - Digitally
   Sign and Verify PDF Documents
+- [peabiru](https://cran.r-project.org/package=peabiru) - Multimodal
+  Routing on ‘OpenStreetMap’ and ‘GTFS’ Networks
 - [polyglotSQL](https://cran.r-project.org/package=polyglotSQL) - SQL
   Parsing, Analysis and Dialect Translation
 - [prqlr](https://cran.r-project.org/package=prqlr) - R Bindings for the
@@ -204,6 +212,8 @@ This is a list of all R packages using Rust on CRAN.
   Estimation of Shifts in the Tempo of Origination
 - [rpic](https://cran.r-project.org/package=rpic) - The ‘pic’ Graphics
   Language Rendered to SVG, PNG and PDF
+- [rquasar](https://cran.r-project.org/package=rquasar) - Survey
+  Microdata to Publication Tables with a ‘Rust’ Backend
 - [rsamplr](https://cran.r-project.org/package=rsamplr) - Sampling
   Algorithms and Spatially Balanced Sampling
 - [rshift](https://cran.r-project.org/package=rshift) - Paleoecology
@@ -252,6 +262,8 @@ This is a list of all R packages using Rust on CRAN.
   the Plain-Text Language ‘tok’
 - [tomledit](https://cran.r-project.org/package=tomledit) - Parse, Read,
   and Edit ‘TOML’
+- [tsorder](https://cran.r-project.org/package=tsorder) - Order
+  Selection for Time Series Models
 
 ## U
 
